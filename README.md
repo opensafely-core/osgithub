@@ -1,5 +1,9 @@
 # osgithub
 
+> [!IMPORTANT]
+> This project is no longer maintained and will not receive further updates or security fixes.
+> The functionality needed by Reports has been moved into the [Reports repository](https://github.com/opensafely-core/reports).
+
 A thin wrapper around the GitHub API.
 
 ## Environment
